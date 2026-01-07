@@ -1,0 +1,273 @@
+/* --- GENEL AYARLAR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Kutuların taşmasını engeller */
+    font-family: 'Segoe UI', sans-serif; /* Yazı tipi */
+    scroll-behavior: smooth; /*sayfa geçişi yavaş */
+}
+
+body {
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Sayfa içeriğini ortalamak ve sınırlamak için */
+.kapsayici {
+    max-width: 1100px; /* İçerik en fazla 1100px geniş olsun */
+    margin: 0 auto; /* Sayfanın ortasında dursun */
+    padding: 0 20px; /* Kenarlardan biraz boşluk */
+}
+
+/* --- MENÜ (NAVBAR) TASARIMI --- */
+.menu {
+    position: fixed; /* Sayfa kayarken yukarıda sabit kalsın */
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Yarı saydam siyah */
+    padding: 15px 0;
+    z-index: 1000; /* Diğer her şeyin üstünde dursun */
+    transition: 0.3s; /* Renk değişimi yumuşak olsun */
+}
+
+/* JavaScript ile eklenecek sınıf (Sayfa aşağı inince devreye girer) */
+.menu-aktif {
+    background-color: #000; /* Tam siyah */
+    padding: 10px 0;
+}
+
+.menü-icerik {
+    display: flex; /* Logo ve linkleri yan yana diz */
+    justify-content: space-between; /* Aralarını aç */
+    align-items: center; /* Dikeyde ortala */
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ffc107; /* Sarı renk */
+}
+
+.menu-linkleri {
+    list-style: none; /* Madde işaretlerini kaldır */
+}
+
+.menu-linkleri li {
+    display: inline; /* Linkleri yan yana diz */
+    margin-left: 20px;
+}
+
+.menu-linkleri a {
+    color: white;
+    text-decoration: none; /* Alt çizgiyi kaldır */
+    font-weight: bold;
+}
+
+/* Randevu Butonu (Menüdeki) */
+.buton-link {
+    background-color: #ffc107;
+    color: black !important;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* --- HERO (KARŞILAMA) BÖLÜMÜ --- */
+.hero-bolumu {
+    height: 100vh; /* Ekran yüksekliğinin tamamı */
+    background-image: url('img/2025-Porsche-911-Carrera-GTS-001-1600.jpg'); /* RESİM YOLUNU BURAYA YAZ */
+    background-size: cover; /* Resmi ekrana sığdır */
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+/* Resmin üzerine siyah tül çekme */
+.karartma {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-icerik {
+    position: relative; /* Karartmanın üzerinde dursun diye */
+    z-index: 2;
+}
+
+.hero-icerik h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* --- BUTONLAR --- */
+.buton {
+    display: inline-block;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.sari-buton {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.sari-buton:hover {
+    background-color: #e0a800; /* Üzerine gelince koyulaşsın */
+    transform: translateY(-5px); /* Butonu hafifçe yukarı kaldırır */
+}
+
+.tam-genislik {
+    width: 100%;
+}
+
+/* --- BÖLÜMLER GENEL --- */
+.bolum {
+    padding: 60px 0; /* Üstten alttan boşluk */
+}
+
+.gri-arka-plan {
+    background-color: #f4f4f4;
+}
+
+.bolum-baslik {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* --- HİZMET KUTULARI (FLEXBOX GRID) --- */
+.kutu-satiri {
+    display: flex; /* Kutuları yan yana diz */
+    justify-content: space-between; /* Aralara eşit boşluk koy */
+    gap: 20px; /* Kutular birbirine yapışmasın */
+    flex-wrap: wrap; /* Mobilde sığmazsa alt satıra geçsin */
+}
+
+.hizmet-kutusu {
+    background: white;
+    flex: 1; /* Mevcut alanı eşit paylaşsınlar */
+    min-width: 250px; /* Çok küçülmesin */
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.ikon {
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+/* --- RANDEVU BÖLÜMÜ --- */
+.esnek-kapsayici {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.yazi-alani {
+    flex: 1; /* Sol taraf */
+}
+
+.form-alani {
+    flex: 1; /* Sağ taraf */
+    background: #333;
+    padding: 30px;
+    border-radius: 10px;
+    color: white;
+}
+
+.avantaj-listesi {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.avantaj-listesi li {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.avantaj-listesi i {
+    color: #ffc107;
+    margin-right: 10px;
+}
+
+/* --- FORM ELEMANLARI --- */
+.form-grubu {
+    margin-bottom: 15px;
+}
+
+.form-grubu label {
+    display: block; /* Alt satıra geçsin */
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.form-grubu input, 
+.form-grubu select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background-color: #444;
+    color: white;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* --- FOOTER İKONLARI --- */
+.footer-ikonlar {
+    margin-bottom: 20px; /* Alttaki yazı ile mesafe bırak */
+}
+
+.footer-ikonlar a {
+    color: white; /* İkon rengi beyaz */
+    font-size: 25px; /* İkon büyüklüğü */
+    margin: 0 15px; /* İkonlar arası boşluk */
+    transition: 0.3s; /* Renk değişimi yumuşak olsun */
+    display: inline-block;
+}
+
+/* Üzerine gelince (Hover) yapılacaklar */
+.footer-ikonlar a:hover {
+    color: #ffc107; /* Sarı renk (Temamızla uyumlu) */
+    transform: translateY(-3px); /* Hafifçe yukarı zıplasın */
+}
+
+/* --- MOBİL UYUMLULUK (Responsive) --- */
+/* Ekran 768px'den küçükse (Tablet ve Telefon) */
+@media (max-width: 768px) {
+    .esnek-kapsayici {
+        flex-direction: column; /* Yan yana olanları alt alta yap */
+        text-align: center;
+    }
+    
+    .menu-linkleri {
+        display: none; /* Mobilde menüyü gizle (Basitlik için) */
+    }
+    
+    .hero-icerik h1 {
+        font-size: 2rem;
+    }
+}

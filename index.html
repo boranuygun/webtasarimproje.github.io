@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProWash</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav id="anaMenu" class="menu">
+        <div class="kapsayici menü-icerik">
+            <div class="logo">
+                PRO<span>WASH</span>
+            </div>
+            
+            <ul class="menu-linkleri">
+                <li><a href="#anasayfa">Ana Sayfa</a></li>
+                <li><a href="#hizmetler">Hizmetler</a></li>
+                <li><a href="#randevu" class="buton-link">Randevu Al</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="anasayfa" class="hero-bolumu">
+        <div class="karartma"></div>
+        
+        <div class="kapsayici hero-icerik">
+            <h1>ARACINIZIN IŞILTISINI GERİ KAZANIN</h1>
+            <p>Premium yıkama ve detaylı temizlik hizmetleri.</p>
+            <a href="#randevu" class="buton sari-buton">Hemen Planla</a>
+        </div>
+    </section>
+
+    <section id="hizmetler" class="bolum gri-arka-plan">
+        <div class="kapsayici">
+            <div class="bolum-baslik">
+                <h2>Hizmetlerimiz</h2>
+                <p>Aracınız için en iyi çözümler</p>
+            </div>
+
+            <div class="kutu-satiri">
+                
+                <div class="hizmet-kutusu">
+                    <i class="fa-solid fa-soap ikon"></i>
+                    <h3>Premium Yıkama</h3>
+                    <p>Çiziksiz dış yıkama ve jant temizliği.</p>
+                </div>
+
+                <div class="hizmet-kutusu">
+                    <i class="fa-solid fa-couch ikon"></i>
+                    <h3>İç Detay</h3>
+                    <p>Koltuk yıkama ve sterilizasyon.</p>
+                </div>
+
+                <div class="hizmet-kutusu">
+                    <i class="fa-solid fa-gem ikon"></i>
+                    <h3>Seramik Kaplama</h3>
+                    <p>3 yıl garantili boya koruma.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="randevu" class="bolum">
+        <div class="kapsayici esnek-kapsayici">
+            
+            <div class="yazi-alani">
+                <h2>Randevu Oluştur</h2>
+                <p>Sıra beklemeden, zamanında hizmet alın.</p>
+                <ul class="avantaj-listesi">
+                    <li><i class="fa-solid fa-check"></i> Hızlı İşlem</li>
+                    <li><i class="fa-solid fa-check"></i> Güvenli Ödeme</li>
+                </ul>
+            </div>
+
+            <div class="form-alani">
+                <form id="randevuFormu">
+                    
+                    <div class="form-grubu">
+                        <label>Ad Soyad:</label>
+                        <input type="text" id="isimInput" placeholder="Adınız..." required>
+                    </div>
+
+                    <div class="form-grubu">
+                        <label>Telefon:</label>
+                        <input type="tel" id="telInput" placeholder="05XX..." required>
+                    </div>
+
+                    <div class="form-grubu">
+                        <label>Hizmet:</label>
+                        <select id="hizmetSelect">
+                            <option value="Secilmedi">Seçiniz...</option>
+                            <option value="Yikama">Yıkama</option>
+                            <option value="Detay">Detaylı Temizlik</option>
+                        </select>
+                    </div>
+
+                    <div class="form-grubu">
+                        <label>Tarih:</label>
+                        <input type="datetime-local" id="tarihInput" required>
+                    </div>
+
+                    <button type="submit" class="buton sari-buton tam-genislik">Randevuyu Kaydet</button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        
+        <div class="footer-ikonlar">
+            <a href="https://www.instagram.com" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            
+            <a href="https://wa.me/905550000000" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <a href="https://maps.google.com" target="_blank">
+                <i class="fa-solid fa-map-location-dot"></i>
+            </a>
+        </div>
+        <p>&copy; PROWASH - Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
